@@ -769,7 +769,7 @@ section { padding: 65px 22px; }
 </style>
 </head>
 <body>
-<audio id="weddingMusic" loop>
+<audio id="weddingMusic" loop preload="auto" playsinline>
   <source src="wedding-music.mp3.mp3" type="audio/mpeg">
 </audio>
 <div id="welcomeCover" class="welcome-cover">
@@ -951,6 +951,7 @@ const welcomeCover = document.getElementById('welcomeCover');
 const openInvitation = document.getElementById('openInvitation');
 
 openInvitation.addEventListener('click', function () {
+
   weddingMusic.play().catch(error => {
     console.log('خطا در پخش موسیقی:', error);
   });
@@ -960,6 +961,7 @@ openInvitation.addEventListener('click', function () {
   setTimeout(() => {
     welcomeCover.remove();
   }, 2200);
+
 });
 </script>
 </body>
