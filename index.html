@@ -86,29 +86,56 @@ section { padding: 65px 22px; }
   font-size: 11px;
   letter-spacing: 4px;
   margin-bottom: 25px;
+  transform: translateY(-12px);
 }
-.names {
-  font-family: 'Noto Nastaliq Urdu', serif !important;
-  font-size: clamp(42px, 12vw, 58px);
-  font-weight: 400;
-  line-height: 2;
+.names-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Noto Nastaliq Urdu', serif;
   color: #795126;
-  text-shadow: 0 2px 8px rgba(123,83,35,.12);
+  line-height: 2.1;
 }
-.amp {
-  display: inline-block;
+
+.name-samira {
+  font-size: clamp(42px, 12vw, 58px);
+  line-height: 2;
+  transform: translate(25px, -15px) !important;
+  margin: 0;
+}
+
+.name-amp {
   font-family: Georgia, serif;
-  font-size: 31px;
-  font-weight: 400;
+  font-size: 23px;
   color: #b58a4d;
-  line-height: 1.3;
+  line-height: 1.4;
+  margin: -5px 0;
+  transform: translateY(10px);
+}
+
+.name-hossein {
+  font-size: clamp(42px, 12vw, 58px);
+  line-height: 2;
+  transform: translateX(-13px);
+  margin: 0;
+}
+
+.family-names {
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #947344;
+  letter-spacing: 1px;
+  margin-top: 16px;
+  margin-bottom: 0;
+  transform: translateY(26px);
 }
 .hero-divider {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
-  margin: 17px auto 19px;
+  margin: 32px auto 25px;
   color: #ae8041;
   font-size: 20px;
 }
@@ -127,7 +154,7 @@ section { padding: 65px 22px; }
     font-style: normal;
     color: #80613b;
     line-height: 2;
-    margin-top: 8px;
+    margin-top: 18px;
 }
 .scroll {
   position: absolute;
@@ -805,7 +832,13 @@ section { padding: 65px 22px; }
 <section class="hero">
   <div class="hero-content">
     <div class="small-title">WEDDING INVITATION</div>
-    <h1 class="names">سمیرا<br><span class="amp">&</span><br>حسین</h1>
+    <div class="names-group">
+  <div class="name-samira">سمیرا</div>
+  <div class="name-amp">&</div>
+  <div class="name-hossein">حسین</div>
+</div>
+
+<div class="family-names">خدایاری - احمدی</div>
     <div class="hero-divider">♡</div>
     <p class="intro">باهم، برای هم تا همیشه...</p>
   </div>
@@ -867,6 +900,9 @@ section { padding: 65px 22px; }
   <p class="attendance-note">
     با احترام، چنانچه افتخار میزبانی شما را نداریم، ما را مطلع فرمایید.
   </p>
+  <p class="contact-number" dir="ltr">
+  (09122824119)
+</p>
 </div>
 </section>
 
